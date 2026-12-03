@@ -23,6 +23,12 @@ Soci: persones que utilitzen el gimnàs i necessiten consultar i reservar classe
 3.Gestionar les classes i consultar les places disponibles.
 4.Gestionar les reserves i consultar el calendari de classes.
 
+### Soci
+1.Consultar el calendari i la disponibilitat de les classes.
+2.Reservar una classe de manera ràpida i senzilla.
+3.Consultar i gestionar les seves reserves.
+4.Consultar la seva rutina i el seu progrés esportiu.
+
 ## Restriccions
 Accessibilitat WCAG 2.2 AA, funcionament en mòbil, idioma català (amb previsió per al castellà i l'anglès).
  
